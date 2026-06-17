@@ -177,8 +177,3 @@ Current provider is SQLite.
 cd apps/backend
 bunx prisma generate
 ```
-
-## Credits
-
-Initial concept implementation follows the public tutorial by Harkirat Singh:
-https://www.youtube.com/watch?v=iNJ7z4YLQFk
